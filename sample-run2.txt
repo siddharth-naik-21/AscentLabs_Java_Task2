@@ -1,0 +1,38 @@
+PS C:\Users\naiks\OneDrive\Desktop\Ascentlab_tasks\AscentLabs_Java_Task2> javac tasktwo.java
+PS C:\Users\naiks\OneDrive\Desktop\Ascentlab_tasks\AscentLabs_Java_Task2> java tasktwo
+Enter a statement/word: 
+Never odd or even
+
+The word/sentence: Never odd or even
+The reverse version of the Statement is: neveroddoreven
+The given statement is a palindrome. 
+Vowel identification(one by one letter)
+The letters/statement is not a vowels
+The letter is a vowels
+The vowel is: e
+The letters/statement is not a vowels
+The letter is a vowels
+The vowel is: e
+The letters/statement is not a vowels
+The letter is a vowels
+The vowel is: o
+The letters/statement is not a vowels
+The letters/statement is not a vowels
+The letter is a vowels
+The vowel is: o
+The letters/statement is not a vowels
+The letter is a vowels
+The vowel is: e
+The letters/statement is not a vowels
+The letter is a vowels
+The vowel is: e
+The letters/statement is not a vowels
+No. of Vowels: 6
+Longest word: Never
+Length of longest word:5
+          Analysis          
+The word/sentence: Never odd or even
+length of word/sentence: 17
+No. of Vowels: 6
+Longest word: Never
+Length of longest word:5
