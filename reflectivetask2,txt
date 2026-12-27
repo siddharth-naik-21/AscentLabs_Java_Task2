@@ -1,0 +1,16 @@
+In task 2 i have build a text toolkit which identifies the word or statement is palindrome or not. 
+It checks whether the words contain vower or not it check letter by letter and prints the vowel when it identifies then the program provides the number of vowels. 
+Longest word in the statement and its length.
+
+The main problem i faced was the heart of the problem statement that was string manipulation. 
+As i learned about strings i learned about StringBuilder which modifies the string but its not the actual String so i assigned name and nameone 
+which contains original and modified values respectively. 
+I learned that string can be compared using .equals and .equalsIgnoreCase and not the operator. 
+
+Then learned to remove spaces between sentences to make the palindrome as in comparison the string also accepts space during palindrome comparison 
+and converted the reverse value into the String using toString.
+
+And i faced i problem of uppercase and lower case so i converted all the letters in lower cases which results the successful execution of the code logically.
+
+Overall after learning about Strings it was easy to execute the program by using loops and conditional statements. I am confident in solving similar problem 
+Statements but need to practice more on implementation. This task gave me the exposure to take more problems ahead.
